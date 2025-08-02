@@ -6,7 +6,7 @@ import { ClickCounter } from "./ClickCounter";
 export const App = () => {
     return (
         <div>
-            <h1>Hi Hello World!</h1>
+            <h1>Hello World!</h1>
             <h2>{process.env.NODE_ENV}</h2>
             <h2>{process.env.name}</h2>
             <img src={IMAGE} alt="image" width={500} height={500} />
